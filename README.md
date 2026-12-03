@@ -6,6 +6,8 @@ B.E. Biomedical Engineering undergraduate at ACS College of Engineering, Bengalu
 
 ## Website
 
+[View the live portfolio](https://sidduvhosamani.github.io/Siddhartha-V-Hosamani.-Portfolio/)
+
 The complete responsive portfolio is in `index.html`, with embedded styles and JavaScript. No build step or extra assets are required.
 
 GitHub Pages: publish the `main` branch from `/ (root)` under Settings → Pages.
