@@ -20,6 +20,10 @@ An educational emergency-response simulation.
 
 - [Project demo](https://sidduvhosamani.github.io/LIFEQUEST-108/)
 
+## Revqora parent brand
+
+[Visit Revqora's emerging parent-brand website](https://sidduvhosamani.github.io/Siddhartha-V-Hosamani.-Portfolio/revqora/). The parent brand is an early-stage founder-led initiative, not represented as a registered company.
+
 ## Portfolio
 
 [Visit the live portfolio](https://sidduvhosamani.github.io/Siddhartha-V-Hosamani.-Portfolio/)
