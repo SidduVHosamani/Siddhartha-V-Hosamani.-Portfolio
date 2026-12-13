@@ -22,7 +22,7 @@ An educational emergency-response simulation.
 
 ## Revqora parent brand
 
-[Visit Revqora's emerging parent-brand website](https://sidduvhosamani.github.io/Siddhartha-V-Hosamani.-Portfolio/revqora/). The parent brand is an early-stage founder-led initiative, not represented as a registered company.
+[Visit Revqora's emerging parent-brand website](https://revqora-bio.github.io/revqorabio.github.io/revqora/). The parent brand is an early-stage founder-led initiative, not represented as a registered company.
 
 ## Portfolio
 
