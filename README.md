@@ -2,6 +2,14 @@
 
 I'm a second-year B.E. Biomedical Engineering student at Dr. ACS College of Engineering, Bengaluru, and an **emerging entrepreneur** exploring responsible healthcare technology and biomedical knowledge-sharing.
 
+## Revqora ecosystem
+
+Parent website: https://sidduvhosamani.github.io/Siddhartha-V-Hosamani.-Portfolio/revqora/
+
+[Revqora brand and launch guide](revqora/BRAND_GUIDE.md) · [Parent vector logo](revqora/assets/revqora-logo.svg)
+
+Revqora is an emerging founder-led umbrella brand; Revqora Bio and NephroGuard AI are its current initiatives. NephroGuard AI is a rule-based research prototype using fictional data, not a clinically validated medical device.
+
 ## Initiatives
 
 ### Revqora Bio — Founder
