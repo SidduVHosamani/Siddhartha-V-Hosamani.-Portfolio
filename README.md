@@ -12,8 +12,8 @@ Contact: revqorabio@gmail.com
 ### NephroGuard AI — Creator
 An early-stage, rule-based kidney-health trend-monitoring research prototype. It organizes creatinine, eGFR and urine ACR values and flags trends for possible clinician review. The demo uses fictional data, is not clinically validated and does not diagnose or recommend treatment.
 
-- [Live demo](https://sidduvhosamani.github.io/NephroGuard-AI/)
-- [Source repository](https://github.com/SidduVHosamani/NephroGuard-AI/)
+- [Live demo](https://revqora-bio.github.io/NephroGuard-AI/)
+- [Source repository](https://github.com/revqora-bio/NephroGuard-AI/)
 
 ### LIFEQUEST 108
 An educational emergency-response simulation.
